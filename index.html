@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SHARE Digital Security Fellowship</title>
+  <meta name="description" content="SHARE Digital Security Fellowship: meet the fellows and their projects, year by year.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <a class="brand" href="https://sharefoundation.info/en/" aria-label="SHARE Foundation">
+        <!-- Replace with the real SHARE logo: <img src="images/logos/share.svg" alt="SHARE Foundation"> -->
+        <span class="brand-mark">SHARE</span>
+        <span class="brand-sub">Foundation</span>
+      </a>
+      <h1 class="title">SHARE Digital Security Fellowship</h1>
+      <nav class="years" id="years" aria-label="Choose a year"></nav>
+    </div>
+    <div class="grid-bg" aria-hidden="true"></div>
+  </header>
+
+  <main class="wrap">
+    <!-- LIST OF FELLOWS -->
+    <section id="list-view" class="view" aria-live="polite">
+      <div class="year-head">
+        <h2 class="year-big" id="year-title">2026</h2>
+        <p class="year-intro" id="year-intro"></p>
+      </div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <!-- ONE FELLOW PROFILE -->
+    <section id="profile-view" class="view" hidden>
+      <a class="back" id="back" href="#">&larr; All fellows</a>
+      <article class="profile" id="profile"></article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="logos">
+        <div class="logo-group">
+          <p class="logo-label">Supported by</p>
+          <div class="logo-row">
+            <!-- Replace each box with: <img src="images/logos/osf-wb.svg" alt="Open Society Foundations – Western Balkans"> -->
+            <div class="logo-slot">Donor logo</div>
+            <div class="logo-slot">Donor logo</div>
+          </div>
+        </div>
+        <div class="logo-group">
+          <p class="logo-label">Organised by</p>
+          <div class="logo-row">
+            <!-- Replace with: <img src="images/logos/share.svg" alt="SHARE Foundation"> -->
+            <div class="logo-slot">SHARE logo</div>
+          </div>
+        </div>
+      </div>
+      <p class="disclaimer">The program has been supported by the Open Society Foundations – Western Balkans and the National Endowment for Democracy.</p>
+      <p class="copy"><a href="https://sharefoundation.info/en/">sharefoundation.info</a></p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
